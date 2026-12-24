@@ -1,20 +1,10 @@
 📺 Первый канал — реконструкция часов
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PROJECT-RETRO%20TV-00CFFF?style=for-the-badge&labelColor=071A52" />
-  <img src="https://img.shields.io/badge/ERA-2000s-FF4DAB?style=for-the-badge&labelColor=071A52" />
-  <img src="https://img.shields.io/badge/STATUS-RECONSTRUCTED-00E5A8?style=for-the-badge&labelColor=071A52" />
-  <img src="https://img.shields.io/badge/MADE%20WITH-PASSION-FFD166?style=for-the-badge&labelColor=071A52" />
 </p><h1 align="center">🔵 ВРЕМЯ. ЭФИР. НОСТАЛЬГИЯ.</h1><p align="center">
   <b>Реконструкция легендарных телевизионных часов «Первого канала»</b>
   <br/>
   Воссоздание атмосферы российского телевидения в цифровом пространстве.
-</p>---
-
-<p align="center">
-  <img src="https://placehold.co/1000x420/071A52/FFFFFF?text=CHANNEL+ONE+%7C+CLOCK+RECONSTRUCTION" width="100%" alt="Превью реконструкции часов Первого канала"/>
-</p><p align="center">
-  <i>Некоторые моменты времени хочется пережить ещё раз.</i>
 </p>---
 
 ✨ О проекте
