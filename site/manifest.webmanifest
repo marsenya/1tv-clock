@@ -1,0 +1,9 @@
+{
+  "name": "Часы на облаках",
+  "short_name": "Часы",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#06174d",
+  "theme_color": "#06174d",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
